@@ -4,6 +4,8 @@ MCP server for the [Bukvarix API](https://www.bukvarix.com/api.html) — keyword
 
 Exposes 5 tools that map 1:1 onto Bukvarix's HTTP endpoints, handling percent-encoding, BOM stripping, and error surfacing for you. Works out of the box with the free API key (`api_key=free`).
 
+Project page: [bukvarix-mcp – MCP server for keyword research in an AI chat](https://grish.me/en/projects/bukvarix-mcp/?utm_source=github&utm_medium=social&utm_campaign=readme)
+
 ## Tools
 
 | Tool | Endpoint | Description |
